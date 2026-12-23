@@ -21,7 +21,7 @@ client -> [auth] -> [rate limit + token budget] -> [cache] -> [router] -> provid
 
 ## Run
 ```bash
-./build.sh                      # compile + 18 tests + jar
+bash ./build.sh                      # compile + 18 tests + jar
 java -jar out/ai-gateway.jar    # listens on 127.0.0.1:8080
 
 curl -XPOST localhost:8080/v1/complete \
